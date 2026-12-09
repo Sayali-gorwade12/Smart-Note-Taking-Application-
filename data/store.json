@@ -1,0 +1,111 @@
+{
+  "notes": [
+    {
+      "id": "f568388a-c717-453a-82b0-be92d6b5d38a",
+      "clientId": "f568388a-c717-453a-82b0-be92d6b5d38a",
+      "title": "Today's Day",
+      "content": "Today is my External GEN-AI Practical Exam ",
+      "folder": "Study",
+      "tags": [],
+      "isPinned": false,
+      "isFavorite": false,
+      "color": "default",
+      "createdAt": "2026-12-09T05:04:32.224Z",
+      "updatedAt": "2026-12-09T05:29:38.394Z"
+    },
+    {
+      "id": "seed-1",
+      "clientId": "seed-1",
+      "title": "Welcome to SmartNote (MERN Stack)",
+      "content": "# Getting Started with SmartNote\n\nYour notes are stored persistently in your browser's localStorage and automatically synced with the Express + MongoDB backend whenever available.\n\n## Key Features\n- Create, edit, and delete notes in real time\n- Search instantaneously by title, content, or tag\n- Organize with custom folders and multi-tag chips\n- Pin critical notes to keep them anchored at the top\n- Group favorite notes using the Favorites toggle or sidebar view\n- Use Smart Assist tools to auto-suggest tags or summarize long notes",
+      "folder": "Personal",
+      "tags": [
+        "welcome",
+        "guide",
+        "mern"
+      ],
+      "isPinned": true,
+      "isFavorite": true,
+      "color": "amber",
+      "createdAt": "2026-12-09T02:03:24.133Z",
+      "updatedAt": "2026-12-09T04:53:24.133Z"
+    },
+    {
+      "id": "seed-2",
+      "clientId": "seed-2",
+      "title": "MERN Architecture Checklist",
+      "content": "## Stack Layers\n- MongoDB & Mongoose schemas for Notes and Folders\n- Express REST API (/api/notes, /api/folders, /api/health)\n- React 19 + Vite responsive 3-pane workspace\n- Node.js runtime with automatic local JSON fallback\n\n## Next Milestones\n- Add custom study folders for semester subjects\n- Test offline persistence across browser reloads",
+      "folder": "Work",
+      "tags": [
+        "architecture",
+        "react",
+        "mongodb"
+      ],
+      "isPinned": false,
+      "isFavorite": true,
+      "color": "violet",
+      "createdAt": "2026-12-09T03:03:24.133Z",
+      "updatedAt": "2026-12-09T04:38:24.133Z"
+    },
+    {
+      "id": "seed-3",
+      "clientId": "seed-3",
+      "title": "Operating Systems — Unit 3 Notes",
+      "content": "CPU Scheduling & Deadlock Avoidance:\n- Round Robin ensures fair time-quantum allocation for interactive processes.\n- Banker's Algorithm checks safe state before granting resource requests.\n- Remember to review semaphore vs mutex synchronization examples before Friday's quiz.",
+      "folder": "Study",
+      "tags": [
+        "exam",
+        "cs",
+        "summary"
+      ],
+      "isPinned": false,
+      "isFavorite": false,
+      "color": "emerald",
+      "createdAt": "2026-12-09T03:33:24.133Z",
+      "updatedAt": "2026-12-09T04:18:24.133Z"
+    },
+    {
+      "id": "seed-4",
+      "clientId": "seed-4",
+      "title": "Weekend App Ideas",
+      "content": "1. Flashcard generator from Markdown study notes\n2. Keyboard-first Pomodoro timer synced with active tasks\n3. Reading list tracker with quick tag filters",
+      "folder": "Ideas",
+      "tags": [
+        "brainstorm",
+        "projects"
+      ],
+      "isPinned": false,
+      "isFavorite": false,
+      "color": "sky",
+      "createdAt": "2026-12-09T04:03:24.133Z",
+      "updatedAt": "2026-12-09T04:03:24.133Z"
+    }
+  ],
+  "folders": [
+    {
+      "id": "folder-personal",
+      "name": "Personal",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "folder-work",
+      "name": "Work",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "folder-study",
+      "name": "Study",
+      "color": "#10b981"
+    },
+    {
+      "id": "folder-ideas",
+      "name": "Ideas",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "folder-fb8c03b3",
+      "name": "Research",
+      "color": "#3b82f6"
+    }
+  ]
+}

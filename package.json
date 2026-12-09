@@ -1,0 +1,13 @@
+{
+  "name": "smart-note-mern",
+  "version": "1.0.0",
+  "description": "Smart Note-Taking Application built with the MERN Stack (MongoDB, Express, React, Node.js) with browser localStorage persistence",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  }
+}
